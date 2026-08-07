@@ -26,7 +26,21 @@ Administra tu cuenta de postale.io desde cualquier agente de IA compatible con M
 
 ## Instalación
 
-Primero clona y compila:
+### Instalación rápida (sin clonar)
+
+El paquete puede ejecutarse directamente desde GitHub vía `npx` — se compila solo en la primera instalación:
+
+```bash
+claude mcp add postale \
+  --env POSTALE_API_KEY=tu_api_key_aqui \
+  -- npx -y github:fmendezy/MCP-postale.io
+```
+
+Para otros clientes, usa `npx` como comando con args `["-y", "github:fmendezy/MCP-postale.io"]` en los ejemplos JSON/TOML de abajo.
+
+### Desde el código fuente
+
+Clona y compila:
 
 ```bash
 git clone https://github.com/fmendezy/MCP-postale.io.git
