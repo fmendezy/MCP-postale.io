@@ -1,0 +1,55 @@
+{
+  "name": "postale-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the postale.io email hosting API — manage domains, mailboxes, aliases, DNS/DKIM, branding and logs from any MCP-compatible AI agent.",
+  "license": "MIT",
+  "author": "Francisco Mendez",
+  "type": "module",
+  "bin": {
+    "postale-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/index.js', 0o755)\"",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "node test/smoke.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fmendezy/MCP-postale.io.git"
+  },
+  "homepage": "https://github.com/fmendezy/MCP-postale.io#readme",
+  "bugs": {
+    "url": "https://github.com/fmendezy/MCP-postale.io/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postale",
+    "postale.io",
+    "email",
+    "email-hosting",
+    "ai",
+    "claude",
+    "codex",
+    "llm"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^20.0.0"
+  }
+}
