@@ -26,17 +26,17 @@ Manage your postale.io account from any MCP-compatible AI agent — Claude Code,
 
 ## Installation
 
-### Quick install (no clone needed)
+### Quick install (recommended)
 
-The package can run straight from GitHub via `npx` — it builds itself on first install:
+The package is published on npm as [`postale-mcp`](https://www.npmjs.com/package/postale-mcp) — no clone or build needed:
 
 ```bash
 claude mcp add postale \
   --env POSTALE_API_KEY=your_api_key_here \
-  -- npx -y github:fmendezy/MCP-postale.io
+  -- npx -y postale-mcp
 ```
 
-For other clients, use `npx` as the command with args `["-y", "github:fmendezy/MCP-postale.io"]` in the JSON/TOML examples below.
+For other clients, use `npx` as the command with args `["-y", "postale-mcp"]` in the JSON/TOML examples below. (Running straight from GitHub also works: `npx -y github:fmendezy/MCP-postale.io`.)
 
 ### From source
 

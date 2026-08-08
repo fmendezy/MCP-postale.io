@@ -9,7 +9,7 @@ You are an AI agent installing the **postale-mcp** server so your user can manag
 
 ## Install
 
-**Preferred (no clone):** use `npx -y github:fmendezy/MCP-postale.io` directly as the server command in the client config below — npm builds the package automatically on first run. In that case set `<REPO-CMD>` = `npx` with args `["-y", "github:fmendezy/MCP-postale.io"]` and skip to "Register".
+**Preferred (no clone):** the package is on npm as `postale-mcp`. Use `npx -y postale-mcp` directly as the server command in the client config below — set the command to `npx` with args `["-y", "postale-mcp"]` and skip to "Register". (`npx -y github:fmendezy/MCP-postale.io` also works.)
 
 **From source:**
 
